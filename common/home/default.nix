@@ -7,7 +7,9 @@
     "claude-code"
     "discord"
     "discord-canary"
+    "discord-canary-unwrapped"
     "discord-ptb"
+    "discord-ptb-unwrapped"
     "discord-unwrapped"
     "spotify"
   ];
