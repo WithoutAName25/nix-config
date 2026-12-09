@@ -9,7 +9,7 @@ in
   programs.spicetify = {
     enable = true;
     enabledExtensions = with spicePkgs.extensions; [
-      sideHide
+      # sidebarCustomizer
       spicyLyrics
     ];
     theme = spicePkgs.themes.catppuccin;
